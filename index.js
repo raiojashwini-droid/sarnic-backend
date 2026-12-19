@@ -40,7 +40,8 @@ app.use(
         "https://project.phoenix-dezign.com",
         "https://sarnicss.netlify.app",
         "https://sarnicc.netlify.app",
-        "https://sarniccc.netlify.app"
+        "https://sarniccc.netlify.app",
+        "https://phoenixwebb.netlify.app",
       ];
       if (allowedOrigins.includes(cleanOrigin) || origin === "null" || origin.startsWith("file://")) {
         return callback(null, true);
